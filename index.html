@@ -11,6 +11,7 @@
 
     <div class="container">
 
+        <!-- 1. HEADER: ფოტო • სახელი • პოზიცია -->
         <header>
             <div class="header-info">
                 <h1>მარიამ გაბეჩავა</h1>
@@ -22,20 +23,22 @@
                 <img src="profile.png" alt="მარიამ გაბეჩავა - პროფილის ფოტო" width="150">
                 <figcaption>მარიამ გაბეჩავა — პროფილის ფოტო</figcaption>
             </figure>
-
-            <nav>
-                <ul>
-                    <li><a href="#about">ჩემ შესახებ</a></li>
-                    <li><a href="#personal-info">პირადი ინფორმაცია</a></li>
-                    <li><a href="#experience">გამოცდილება</a></li>
-                    <li><a href="#education">განათლება</a></li>
-                    <li><a href="#skills">უნარები</a></li>
-                    <li><a href="#projects">პროექტები</a></li>
-                    <li><a href="#contact">დამიკავშირდით</a></li>
-                </ul>
-            </nav>
         </header>
 
+        <!-- 2. NAV: ბმულები სექციებზე -->
+        <nav>
+            <ul>
+                <li><a href="#about">ჩემ შესახებ</a></li>
+                <li><a href="#personal-info">პირადი ინფო</a></li>
+                <li><a href="#experience">გამოცდილება</a></li>
+                <li><a href="#education">განათლება</a></li>
+                <li><a href="#skills">უნარები</a></li>
+                <li><a href="#projects">პროექტები</a></li>
+                <li><a href="#contact">დამიკავშირდით</a></li>
+            </ul>
+        </nav>
+
+        <!-- 3. MAIN: ძირითადი სექციები -->
         <main>
             <!-- სექცია 1: ჩემ შესახებ -->
             <section id="about">
@@ -47,30 +50,25 @@
                 </p>
             </section>
 
-            <!-- სექცია 2: პირადი ინფორმაცია -->
+            <!-- სექცია 2: პირადი ინფო -->
             <section id="personal-info">
-                <h2>პირადი ინფორმაცია</h2>
-                <dl>
-                    <dt><strong>ქალაქი:</strong></dt>
-                    <dd>ბათუმი, საქართველო</dd>
-                    <dt><strong>მისამართი:</strong></dt>
-                    <dd>მემედ აბაშიძის 7</dd>
-                    <dt><strong>ტელეფონი:</strong></dt>
-                    <dd><a href="tel:+995595017577">+995 595 01 75 77</a></dd>
-                    <dt><strong>ელ-ფოსტა:</strong></dt>
-                    <dd><a href="mailto:mariamigabechava3@gmail.com">mariamigabechava3@gmail.com</a></dd>
-                </dl>
+                <h2>პირადი ინფო</h2>
+                <ul>
+                    <li><strong>ქალაქი:</strong> ბათუმი, საქართველო</li>
+                    <li><strong>მისამართი:</strong> მემედ აბაშიძის 7</li>
+                    <li><strong>ტელეონი:</strong> <a href="tel:+995595017577">+995 595 01 75 77</a></li>
+                    <li><strong>ელ-ფოსტა:</strong> <a href="mailto:mariamigabechava3@gmail.com">mariamigabechava3@gmail.com</a></li>
+                </ul>
             </section>
 
-            <!-- სექცია 3: სამუშაო გამოცდილება ლოგოებით -->
+            <!-- სექცია 3: გამოცდილება (ლოგოებით) -->
             <section id="experience">
-                <h2>სამუშაო გამოცდილება</h2>
+                <h2>გამოცდილება</h2>
 
                 <article>
                     <h3>
                         <img src="agency-logo.png" alt="უძრავი ქონების სააგენტოს ლოგო" width="25">
                         გაყიდვების აგენტი
-            
                     </h3>
                     <p><strong>უძრავი ქონების სააგენტო</strong> | <span class="date">2023 - 2026</span></p>
                     <ul>
@@ -122,7 +120,7 @@
                 </article>
             </section>
 
-            <!-- სექცია 4: განათლება ლოგოთი -->
+            <!-- სექცია 4: განათლება (ლოგოთი) -->
             <section id="education">
                 <h2>განათლება</h2>
 
@@ -131,108 +129,96 @@
                         <img src="skillwill-logo.png" alt="Skillwill College-ის ლოგო" width="25">
                         Skillwill College
                     </h3>
-                    <p>Front-End Development | <span class="date">2026</span></p>
+                    <p><strong>Front-End Development</strong> | <span class="date">2026 - 2027</span></p>
                 </article>
             </section>
 
-            <!-- სექცია 5: პროექტები -->
+            <!-- სექცია 5: უნარები -->
+            <section id="skills">
+                <h2>უნარები</h2>
+
+                <h3>ტექნიკური უნარები:</h3>
+                <ul>
+                    <li><strong>HTML5</strong> — ვებგვერდების სტრუქტურა და სემანტიკა</li>
+                    <li><strong>CSS3</strong> — დიზაინი და სტილიზაცია</li>
+                    <li><strong>Git &amp; GitHub</strong> — ვერსიების კონტროლი და პროექტების მართვა</li>
+                    <li><strong>VS Code</strong> — კოდის რედაქტორი და დეველოპმენტ გარემო</li>
+                    <li><strong>Canva</strong> — ვიზუალური კონტენტისა და პრეზენტაციების შექმნა</li>
+                    <li><strong>MS Office (Word, Excel)</strong> — დოკუმენტაციისა და ცხრილების მართვა</li>
+                </ul>
+
+                <h3>პიროვნული უნარები:</h3>
+                <ul>
+                    <li>ეფექტური კომუნიკაცია და მოლაპარაკებების წარმართვა</li>
+                    <li>გუნდური მუშაობა და მომხმარებელზე ორიენტირებულობა</li>
+                    <li>მაღალი პასუხისმგებლობა და დეტალებზე ორიენტირებულობა</li>
+                </ul>
+
+                <h3>ტოპ 3 მიღწევა:</h3>
+                <ol>
+                    <li><strong>მრავალენოვანი კომუნიკაცია:</strong> საქმიანი მოლაპარაკებებისა და მომსახურების წარმართვა 4 ენაზე;</li>
+                    <li><strong>გაყიდვების მართვა:</strong> 3-წლიანი წარმატებული გამოცდილება უძრავი ქონების სფეროში;</li>
+                    <li><strong>ოპერაციული სიზუსტე:</strong> ჯავშნების, დოკუმენტაციისა და სალარო ოპერაციების უშეცდომო მართვა.</li>
+                </ol>
+            </section>
+
+            <!-- სექცია 6: პროექტები -->
             <section id="projects">
                 <h2>პროექტები</h2>
 
                 <article>
-                    <h3>ვეფხისტყაოსანი — შოთა რუსთაველი (პირველი ვებგვერდი)</h3>                                                                                                                                                                                                                                                                 
+                    <h3>ვეფხისტყაოსანი — შოთა რუსთაველი (პირველი ვებგვერდი)</h3>
                     <p>ჩემი პირველი HTML ვებგვერდი საყვარელ ნაწარმოებზე — სიუჟეტით, პერსონაჟების სიითა და გამოხმაურების ველებით.</p>
+
                     <figure>
-                        <img src="project.png" alt="ვეფხისტყაოსნის ყდა  — ჩემი პირველი პროექტი" width="250">
-                
+                        <img src="project.png" alt="ვეფხისტყაოსნის ყდა — ჩემი პირველი პროექტი" width="250">
                         <figcaption>სურათი 1: ჩემი პირველი ვებგვერდი</figcaption>
                     </figure>
-                    <p>
-                        <a href="vefxistyaosani.html" target="_blank">გახსენი პროექტი</a>
-                    </p>
+
+                    <p><a href="https://github.com" target="_blank">პროექტის ნახვა</a></p>
                 </article>
             </section>
 
-            <!-- სექცია 6: დამიკავშირდით -->
+            <!-- სექცია 7: დამიკავშირდით -->
             <section id="contact">
                 <h2>დამიკავშირდით</h2>
-                <div class="contact-form">
-                    <input type="text" placeholder="თქვენი სახელი">
-                    <input type="email" placeholder="თქვენი ელ-ფოსტა">
+                <form action="#" method="post">
+                    <input type="text" name="name" placeholder="თქვენი სახელი" required>
+                    <input type="email" name="email" placeholder="თქვენი ელ-ფოსტა" required>
                     <button type="submit">გაგზავნა</button>
-                </div>
+                </form>
             </section>
         </main>
 
-               <!-- გვერდითი პანელი: უნარები (ჩადგმული სია) და მიღწევები (ol reversed) -->
-        <aside id="skills">
-            <h2>უნარები და ენები</h2>
+        <!-- 4. ASIDE: ენები • ჰობი • სერტიფიკატები -->
+        <aside>
+            <h2>დამატებითი ინფორმაცია</h2>
             
+            <h3>უცხო ენები:</h3>
             <ul>
-                <li>
-                    <strong>ტექნიკური უნარები:</strong>
-                    <ul>
-                        <li><strong>HTML5</strong> — ვებგვერდების სტრუქტურა და სემანტიკა</li>
-                        <li><strong>CSS3</strong> — დიზაინი და სტილიზაცია</li>
-                        <li><strong>Git &amp; GitHub</strong> — ვერსიების კონტროლი და პროექტების მართვა</li>
-                        <li><strong>VS Code</strong> — კოდის რედაქტორი და დეველოპმენტ გარემო</li>
-                        <li><strong>Canva</strong> — ვიზუალური კონტენტისა და პრეზენტაციების შექმნა</li>
-                        <li><strong>MS Office (Word, Excel)</strong> — დოკუმენტაციისა და ცხრილების მართვა</li>
-                    </ul>
-                </li>
-
-                <li>
-                    <strong>პიროვნული უნარები:</strong>
-                    <ul>
-                        <li>ეფექტური კომუნიკაცია და მოლაპარაკებების წარმართვა</li>
-                        <li>გუნდური მუშაობა და მომხმარებელზე ორიენტირებულობა</li>
-                        <li>მაღალი პასუხისმგებლობა და დეტალებზე ორიენტირებულობა</li>
-                        <li>დროის ეფექტური მართვა და ორგანიზებულობა</li>
-                    </ul>
-                </li>
-
-                <li>
-                    <strong>უცხო ენები:</strong>
-                    <ul>
-                        <li>ქართული — თავისუფლად</li>
-                        <li>თურქული — C1</li>
-                        <li>ინგლისური — B2</li>
-                        <li>რუსული — B1</li>
-                    </ul>
-                </li>
-
-                <li>
-                    <strong>ჰობი:</strong> 
-                    <ul>
-                        <li>ვებ-დიზაინი და ტექნოლოგიების შესწავლა</li> 
-                        <li>მოგზაურობა და ახალი კულტურების გაცნობა</li>
-                        <li>კითხვა</li>
-                    </ul>
-                </li>
+                <li>ქართული — მშობლიური</li>
+                <li>თურქული — C1</li>
+                <li>ინგლისური — B2</li>
+                <li>რუსული — B1</li>
             </ul>
 
-            <div class="skills-group">
-                <h3>ტოპ 3 მიღწევა:</h3>
-                <ol reversed>
-                    <li><strong>პირველი ვებ-პროექტის შექმნა:</strong> სემანტიკური HTML5-ის გამოყენებით ვალიდური პერსონალური CV ვებგვერდის აწყობა Skillwill College-ში სწავლის ფარგლებში;</li>
-                    <li><strong>წარმატებული გარიგებები უძრავ ქონებაში:</strong> მრავალი კმაყოფილი კლიენტი და წარმატებით დასრულებული ყიდვა-გაყიდვის/გაქირავების პროცესები ბათუმის ბაზარზე;</li>
-                    <li><strong>საერთაშორისო მომსახურებისა და ადმინისტრირების გამოცდილება:</strong> სასტუმროს ადმინისტრაციული და ფინანსური ოპერაციების გამართული მართვა უცხოელ სტუმრებთან 4 ენაზე კომუნიკაციით.</li>
-                </ol>
-            </div>
+            <h3>ჰობი:</h3>
+            <ul>
+                <li>კითხვა</li>
+                <li>მოგზაურობა</li>
+                <li>ვებ-ტექნოლოგიების შესწავლა</li>
+            </ul>
+
+            <h3>სერტიფიკატები:</h3>
+            <ul>
+                <li>Front-End Development — Skillwill College (მიმდინარე)</li>
+            </ul>
         </aside>
 
-        <!-- ფუტერი -->
+        <!-- 5. FOOTER: © • სოც. ქსელები -->
         <footer>
             <p>
-                <a href="https://github.com/Mariam-Gabechava?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a> | 
-                <a href="https://www.linkedin.com/in/mariami-gabechava-a3b1b8455/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | 
+                <a href="https://github.com" target="_blank">GitHub</a> | 
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a> | 
                 <a href="mailto:mariamigabechava3@gmail.com">mariamigabechava3@gmail.com</a>
             </p>
-            <p><small>&copy; 2026 მარიამ გაბეჩავა. ყველა უფლება დაცულია.</small></p>
-        </footer>
-
-    </div>
-
-</body>
-</html>
-
